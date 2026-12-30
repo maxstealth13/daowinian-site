@@ -1,0 +1,35 @@
+{
+  "canon_version": "DK-v1.0-review-2026-11-27",
+  "status": "staged_review",
+  "epistemic_notice": "All projections are modelled, not promised. No financial return is offered.",
+  "lens_directory": [
+    {
+      "lens_id": "LENS-0472",
+      "age_cohort": "gen_x_40_59",
+      "stakeholder_face": "parent",
+      "primary_intent": "local_cell_resilience",
+      "payload_path": "/lenses/LENS-0472.md"
+    },
+    {
+      "lens_id": "LENS-0001",
+      "age_cohort": "all",
+      "stakeholder_face": "general",
+      "primary_intent": "general_overview",
+      "payload_path": "/lenses/LENS-0001.md"
+    }
+  ],
+  "country_directory": [
+    {
+      "country_code": "AU",
+      "country_name": "Australia",
+      "sub_region": "Marrickville NSW 2204 / Inner West Council / Grayndler",
+      "gdp_tier": 1,
+      "default_card_id": "CARD-AU-2204",
+      "payload_path": "/cards/AU/CARD-AU-2204.md"
+    }
+  ],
+  "fallback_routes": {
+    "default_lens_path": "/lenses/LENS-0001.md",
+    "default_card_path": "/cards/AU/CARD-AU-2204.md"
+  }
+}
